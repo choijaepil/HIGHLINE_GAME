@@ -41,3 +41,6 @@ PC 키보드용 3D 엔드리스 균형 아케이드 프로토타입입니다. �
 HIGHLINE 원본 코드와 직접 생성한 화면 요소는 `LICENSE`의 MIT 조건으로 공개합니다. Unity 엔진과 프로젝트 패키지는 각 제작자의 이용 약관과 라이선스를 따릅니다.
 
 - [Concrete Wall 004](https://polyhaven.com/a/concrete_wall_004) · Poly Haven. 사진 Charlotte Baglioni, 가공 Dario Barresi. `Assets/Resources/HighlineArt/concrete_wall_004_diff_1k.jpg`에 1K 색상 텍스처를 포함합니다. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)은 이 텍스처에 적용됩니다.
+
+- HIGHLINE was made with Unity®. Unity is a trademark or registered trademark of Unity Technologies.
+- Copyright © 2005–2026 Unity Technologies. All rights reserved.
